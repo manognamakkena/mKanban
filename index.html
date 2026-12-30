@@ -4,29 +4,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>m's Kanban</title>
-    <link rel="stylesheet" href="style.css">
+    <title>m's kanban</title>
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
 </head>
 
-<body>
-    <div class="justify-self-center font-bold">
-        m's Kanban
+<body class="overflow-hidden bg-[url('/assets/bg.jpg')] bg-cover bg-no-repeat">
+    <div class="mt-[3vh] justify-self-center font-[chewy] text-5xl">
+        m's kanban
     </div>
     <!--workspace-->
-    <div class="flex flex-row gap-[4vh] mt-[7vh] bottom-none justify-self-center self-center md:flex-column">
+    <div class="flex flex-row gap-[3vh] mt-[2vh] bottom-none justify-self-center self-center md:flex-column opacity-90">
         <!--past-->
-        <div class="h-[80vh] w-[30vw] bg-black">
-
-        </div>
-        <!--due now-->
         <div class="h-[80vh] w-[30vw] bg-red-200">
 
         </div>
-        <!--verify-->
-        <div class="h-[80vh] w-[30vw] bg-green-200">
+        <!--due now-->
+        <div class="h-[80vh] w-[30vw] bg-blue-200">
 
         </div>
+        <!--verify-->
+        <div class="h-[80vh] w-[30vw] bg-yellow-200">
+
+        </div>
+    </div>
+
+    <!--controls-->
+    <div class="flex flex-row gap-[4vh] justify-self-center mt-[2vh]">
+        <!--archive-->
+        <button class="bg-yellow-200 w-[6vh] h-[6vh] cursor-pointer"></button>
+        <!--delete-->
+        <button class="bg-red-200 w-[6vh] h-[6vh] cursor-pointer"></button>
+        <!--new-->
+        <button class="bg-blue-200 w-[6vh] h-6vh cursor-pointer"></button>
     </div>
 </body>
 
