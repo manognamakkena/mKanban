@@ -1,6 +1,7 @@
 var newButton = document.getElementById('create');
 var deleteButton = document.getElementById('trash');
-
+var entryWindow = document.getElementById('entry');
+var closeButton = document.getElementById('close');
 dragElement(document.getElementById("entry"));
 
 function dragElement(element) {
@@ -40,3 +41,12 @@ function dragElement(element) {
         document.onmousemove = null;
     }
 }
+
+newButton.addEventListener('click', () => {
+    entryWindow.classList.toggle('hidden');
+    entryWindow.classList.toggle('flex');
+});
+
+closeButton.addEventListener('click', () => {
+    entryWindow.classList.toggle('hidden');
+})
