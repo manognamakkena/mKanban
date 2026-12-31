@@ -2,6 +2,7 @@ var newButton = document.getElementById('create');
 var deleteButton = document.getElementById('trash');
 var entryWindow = document.getElementById('entry');
 var closeButton = document.getElementById('close');
+var submitButton = document.getElementById('submit');
 
 dragElement(document.getElementById("entry"));
 
@@ -53,4 +54,9 @@ newButton.addEventListener('click', () => {
 
 closeButton.addEventListener('click', () => {
     entryWindow.classList.toggle('hidden');
+})
+
+submitButton.addEventListener('click', () => {
+    var taskName = (document.getElementById('name')).innerText;
+    print(taskName);
 })

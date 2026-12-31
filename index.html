@@ -42,23 +42,25 @@
     </div>
 
     <!--new entry-->
-    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[40vh] bg-purple-200 top-10 left-20 cursor-grab">
-        <div id="header" class="items-end w-[inherit] h-[3vh] bg-black justify-end">
+    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[50vh] bg-purple-200 top-10 left-20 opacity-90">
+        <div id="header" class="flex justify-end w-[inherit] h-[3vh] bg-black justify-end cursor-grab">
             <button id="close" class="w-[3vh] h-[3vh] bg-red-300 cursor-pointer"></button>
         </div>
         <!--form/entry-->
         <div class="">
-            <form>
+            <form class="appearance-none ml-[1vh] mt-[2vh]">
                 <label for="tast">name the task: </label>
                 <br>
-                <input type="text" id="name" placeholder="complete calc hw" required>
-                <br>
+                <input type="text" id="name" placeholder="complete calc hw" required
+                    class="bg-purple-100 rounded-[1vh]">
+                <br><br>
                 <label for="description">add a description(optional)</label>
                 <br>
-                <textarea id="description" name="comments" rows="4"
-                    placeholder="write a description or notes here..."></textarea>
-                <br>
-                <button type="button">go!</button>
+                <textarea id="description" name="comments" rows="4" placeholder="add notes or deadline here..."
+                    class="bg-purple-100 rounded-[1vh]"></textarea>
+                <br><br>
+                <button type="button" id="submit"
+                    class="bg-purple-100 rounded-[1.5vh] w-[7vh] h-[6vh] cursor-pointer">add!</button>
             </form>
         </div>
     </div>
