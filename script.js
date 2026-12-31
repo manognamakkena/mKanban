@@ -4,10 +4,14 @@ var deleteButton = document.getElementById('trash');
 dragElement(document.getElementById("entry"));
 
 function dragElement(element) {
+    if (!element) return;
+
     var initialX = 0;
     var initialY = 0;
     var currentX = 0;
     var currentY = 0;
+
+    element.onmousedown = startDragging;
 
     function startDragging(e) {
         e.preventDefault();
