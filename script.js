@@ -2,6 +2,7 @@ var newButton = document.getElementById('create');
 var deleteButton = document.getElementById('trash');
 var entryWindow = document.getElementById('entry');
 var closeButton = document.getElementById('close');
+
 dragElement(document.getElementById("entry"));
 
 function dragElement(element) {
@@ -12,7 +13,10 @@ function dragElement(element) {
     var currentX = 0;
     var currentY = 0;
 
-    element.onmousedown = startDragging;
+    const header = document.getElementById('header');
+    if (header) {
+        header.onmousedown = startDragging;
+    }
 
     function startDragging(e) {
         e.preventDefault();

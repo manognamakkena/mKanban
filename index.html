@@ -36,17 +36,31 @@
     <!--controls-->
     <div class="flex flex-row gap-[4vh] justify-self-center mt-[2vh]">
         <!--delete-->
-        <button id="trash" class="bg-red-200 w-[6vh] h-[6vh] cursor-pointer">-</button>
+        <button id="trash" class="bg-red-200 w-[6vh] h-[6vh] cursor-pointer rounded-full">-</button>
         <!--new-->
-        <button id="create" class="bg-blue-200 w-[6vh] h-[6vh] cursor-pointer">+</button>
+        <button id="create" class="bg-blue-200 w-[6vh] h-[6vh] cursor-pointer rounded-full">+</button>
     </div>
 
     <!--new entry-->
-    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[40vh] bg-white top-10 left-20 cursor-grab">
-        <div class="items-end w-[inherit] h-[3vh] bg-black justify-end">
+    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[40vh] bg-purple-200 top-10 left-20 cursor-grab">
+        <div id="header" class="items-end w-[inherit] h-[3vh] bg-black justify-end">
             <button id="close" class="w-[3vh] h-[3vh] bg-red-300 cursor-pointer"></button>
         </div>
-        Hello World
+        <!--form/entry-->
+        <div class="">
+            <form>
+                <label for="tast">name the task: </label>
+                <br>
+                <input type="text" id="name" placeholder="complete calc hw" required>
+                <br>
+                <label for="description">add a description(optional)</label>
+                <br>
+                <textarea id="description" name="comments" rows="4"
+                    placeholder="write a description or notes here..."></textarea>
+                <br>
+                <button type="button">go!</button>
+            </form>
+        </div>
     </div>
 </body>
 <script src="script.js" defer></script>
