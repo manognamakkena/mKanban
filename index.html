@@ -18,7 +18,10 @@
         m's kanban
     </div>
     <!--workspace-->
-    <div class="flex flex-row gap-[3vh] mt-[2vh] bottom-none justify-self-center self-center opacity-90">
+    <div class="flex flex-row relative gap-[3vh] mt-[2vh] bottom-none justify-self-center self-center opacity-90">
+        <div id="workspace" class="bg-none w-[inherit] h-[inherit]">
+
+        </div>
         <!--past-->
         <div class="h-[80vh] w-[30vw] bg-red-200">
 
@@ -42,7 +45,7 @@
     </div>
 
     <!--new entry-->
-    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[50vh] bg-purple-200 top-10 left-20 opacity-90">
+    <div id="entry" class="hidden flex-col absolute z-20 w-[30vw] h-[50vh] bg-purple-200 top-40 left-90 opacity-90">
         <div id="header" class="flex justify-end w-[inherit] h-[3vh] bg-black justify-end cursor-grab">
             <button id="close" class="w-[3vh] h-[3vh] bg-red-300 cursor-pointer"></button>
         </div>

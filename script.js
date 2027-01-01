@@ -18,6 +18,9 @@ function dragElement(element) {
     if (header) {
         header.onmousedown = startDragging;
     }
+    else {
+        element.onmousedown = startDragging;
+    }
 
     function startDragging(e) {
         e.preventDefault();
@@ -54,9 +57,29 @@ newButton.addEventListener('click', () => {
 
 closeButton.addEventListener('click', () => {
     entryWindow.classList.toggle('hidden');
-})
+});
 
 submitButton.addEventListener('click', () => {
-    var taskName = (document.getElementById('name')).innerText;
-    print(taskName);
-})
+    var taskName = document.getElementById('name').value;
+    var notes = document.getElementById('description').value;
+
+    const workspace = document.getElementById('workspace');
+
+    const newTask = document.createElement('div');
+    newTask.classList.add('flex');
+    newTask.classList.add('absolute');
+    newTask.classList.add('bg-yellow-200');
+    newTask.classList.add('w-[10vw]');
+    newTask.classList.add('h-[20vh]');
+    newTask.classList.add('top-20');
+    newTask.classList.add('left-30');
+    newTask.classList.add('z-30');
+    newTask.classList.add('opacity-90');
+
+    newTask.innerHTML = `<div>${taskName}</div>
+                        <br>
+                        <div>${notes}</div>`;
+
+    workspace.appendChild(newTask);
+    dragElement(newTask);
+});
